@@ -1,0 +1,194 @@
+.request-appointment-container {
+  padding: 20px;
+  margin: 20px;
+}
+
+.request-appointment-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.request-appointment-header h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 8px 0;
+}
+
+.request-appointment-header p {
+  font-size: 16px;
+  color: #666;
+  margin: 0;
+}
+
+.request-appointment-content {
+  padding: 0;
+}
+
+/* Stepper styling */
+.request-appointment-content .MuiStepper-root {
+  margin-bottom: 30px;
+  padding: 20px 0;
+}
+
+.request-appointment-content .MuiStepLabel-root {
+  font-weight: 500;
+}
+
+/* Step content styling */
+.step-content {
+  min-height: 200px;
+  padding: 20px 0;
+}
+
+.step-content .MuiTypography-h6 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+/* Form controls spacing */
+.step-content .MuiFormControl-root {
+  margin-bottom: 24px;
+}
+
+.step-content .MuiTextField-root {
+  margin-bottom: 24px;
+}
+
+/* Card styling for review step */
+.review-card {
+  margin-top: 24px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+}
+
+.review-card .MuiCardContent-root {
+  padding: 20px;
+}
+
+.review-card .MuiTypography-body2 {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+/* Navigation buttons */
+.navigation-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.navigation-buttons .MuiButton-root {
+  min-width: 120px;
+  height: 44px;
+  font-weight: 500;
+}
+
+/* Success step styling */
+.success-step {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.success-step .MuiTypography-h4 {
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.success-step .MuiTypography-body1 {
+  margin-bottom: 24px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.success-step .MuiAlert-root {
+  margin-bottom: 24px;
+}
+
+/* Loading and error states */
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+.error-alert {
+  margin: 16px 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .request-appointment-container {
+    padding: 16px;
+    margin: 10px;
+  }
+  
+  .request-appointment-header h2 {
+    font-size: 24px;
+  }
+  
+  .request-appointment-header p {
+    font-size: 14px;
+  }
+  
+  .step-content {
+    min-height: 250px;
+    padding: 16px 0;
+  }
+  
+  .step-content .MuiTypography-h6 {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+  
+  .step-content .MuiFormControl-root,
+  .step-content .MuiTextField-root {
+    margin-bottom: 20px;
+  }
+  
+  .navigation-buttons {
+    margin-top: 32px;
+    padding-top: 20px;
+  }
+  
+  .navigation-buttons .MuiButton-root {
+    min-width: 100px;
+    height: 40px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .request-appointment-container {
+    padding: 12px;
+    margin: 5px;
+  }
+  
+  .request-appointment-header {
+    margin-bottom: 24px;
+  }
+  
+  .request-appointment-header h2 {
+    font-size: 20px;
+  }
+  
+  .step-content {
+    min-height: 200px;
+    padding: 12px 0;
+  }
+  
+  .navigation-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .navigation-buttons .MuiButton-root {
+    width: 100%;
+  }
+}

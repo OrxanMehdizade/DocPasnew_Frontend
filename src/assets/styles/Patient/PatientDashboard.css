@@ -1,0 +1,157 @@
+/* Patient Dashboard Specific Styles */
+.patient-dashboard-container {
+  padding: 20px;
+  min-height: calc(100vh - 70px);
+  background-color: #f4f4fc;
+}
+
+/* Override grid layout for better responsiveness */
+.patient-dashboard-container .home-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) 1.5fr;
+  grid-template-rows: auto auto 1fr;
+  grid-column-gap: 20px;
+  grid-row-gap: 20px;
+  height: auto;
+  min-height: calc(100vh - 140px);
+}
+
+/* Ensure proper spacing for cards */
+.patient-dashboard-container .home-new-cards {
+  display: flex;
+  padding: 0;
+  justify-content: space-between;
+  grid-area: 1 / 1 / 2 / 4;
+  gap: 15px;
+}
+
+.patient-dashboard-container .home-general-statistics {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  margin: 0;
+  grid-area: 2 / 1 / 3 / 4;
+  min-height: 120px;
+}
+
+.patient-dashboard-container .home-calendar {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+  margin: 0;
+  grid-area: 1 / 4 / 3 / 5;
+}
+
+.patient-dashboard-container .home-today-appointments {
+  margin: 0;
+  padding: 20px;
+  grid-area: 3 / 1 / 4 / 4;
+  min-height: 300px;
+}
+
+.patient-dashboard-container .home-video {
+  color: white;
+  padding: 20px;
+  margin: 0;
+  background-color: #426CFF;
+  border-radius: 15px;
+  min-height: 150px;
+  grid-area: 3 / 4 / 4 / 5;
+  display: flex;
+  align-items: center;
+}
+
+.patient-dashboard-container .home-video img {
+  object-fit: contain;
+  max-width: 120px;
+  height: auto;
+}
+
+/* Fix card sizing */
+.patient-dashboard-container .home-new-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding: 15px 20px;
+  flex: 1;
+  max-width: none;
+  min-width: 200px;
+  height: 120px;
+  border-radius: 15px;
+  background-color: #426CFF;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.patient-dashboard-container .home-new-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(66, 108, 255, 0.3);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .patient-dashboard-container {
+    padding: 10px;
+  }
+
+  .patient-dashboard-container .home-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .patient-dashboard-container .home-new-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .patient-dashboard-container .home-new-card {
+    width: 100%;
+    max-width: none;
+    min-width: auto;
+  }
+
+  .patient-dashboard-container .home-calendar {
+    margin: 0;
+    padding: 15px;
+  }
+
+  .patient-dashboard-container .home-general-statistics,
+  .patient-dashboard-container .home-today-appointments,
+  .patient-dashboard-container .home-video {
+    margin: 0;
+    padding: 15px;
+  }
+}
+
+/* Tablet responsiveness */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .patient-dashboard-container .home-container {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto auto;
+  }
+
+  .patient-dashboard-container .home-new-cards {
+    grid-area: 1 / 1 / 2 / 3;
+  }
+
+  .patient-dashboard-container .home-general-statistics {
+    grid-area: 2 / 1 / 3 / 3;
+  }
+
+  .patient-dashboard-container .home-calendar {
+    grid-area: 3 / 1 / 4 / 2;
+  }
+
+  .patient-dashboard-container .home-video {
+    grid-area: 3 / 2 / 4 / 3;
+  }
+
+  .patient-dashboard-container .home-today-appointments {
+    grid-area: 4 / 1 / 5 / 3;
+  }
+}
+

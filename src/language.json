@@ -1,0 +1,1597 @@
+
+
+
+
+
+{
+  "az": {
+    "header": {
+      "hello": "Salam",
+      "profile": "Profil",
+      "logout": "Çıxış"
+    },
+    "login": {
+      "welcome": "Xoş Gördük",
+      "loginPrompt": "Davam etmək üçün daxil olun.",
+      "password": "Şifrə",
+      "login": "Daxil ol",
+      "registerPrompt": "Hesabınız yoxdur?",
+      "registerLink": "Qeydiyyatdan keç",
+      "forgetPassword": "Şifrəni unutmusan?",
+      "patientLogin": "Pasiyent daxil ol",
+      "doctorTitle": "Həkim Girişi",
+      "areYouPatient": "Pasiyentsiniz?"
+    },
+    "patientLogin": {
+      "welcome": "Xoş Gördük",
+      "loginPrompt": "Davam etmək üçün daxil olun.",
+      "password": "Şifrə",
+      "login": "Daxil ol",
+      "registerPrompt": "Hesabınız yoxdur?",
+      "registerLink": "Qeydiyyatdan keç",
+      "forgetPassword": "Şifrəni unutmusan?",
+      "doctorLogin": "Həkim daxil ol",
+      "patientTitle": "Pasiyent Girişi",
+      "areYouDoctor": "Həkimsiniz?"
+    },
+    "email": "Email",
+    "register": {
+      "createAccount": "Hesab yarat",
+      "next": "Növbəti",
+      "haveAccount": "Hesabınız var?",
+      "loginLink": "Daxil ol",
+      "patientRegister": "Pasiyent qeydiyyatı"
+    },
+    "patientRegister": {
+      "createAccount": "Hesab yarat",
+      "next": "Növbəti",
+      "haveAccount": "Hesabınız var?",
+      "loginLink": "Daxil ol",
+      "doctorRegister": "Həkim qeydiyyatı"
+    },
+    "twoStepVerification": {
+      "verifyNumber": "Email təsdiq et",
+      "enterCode": "Email ünvanınıza göndərilən 4 qərəmli kodu yazın.",
+      "next": "Növbəti",
+      "resendCode": "Kodu yenilə",
+      "click": "klik",
+      "back": "Geri"
+    },
+    "patientTwoStepVerification": {
+      "verifyNumber": "Email təsdiq et",
+      "enterCode": "Email ünvanınıza göndərilən 4 qərəmli kodu yazın.",
+      "next": "Növbəti",
+      "resendCode": "Kodu yenilə",
+      "click": "klik",
+      "back": "Geri"
+    },
+    "completeRegistration": {
+      "accountInfo": "Hesab məlumatları",
+      "firstName": "Ad",
+      "lastName": "Soyad",
+      "clinic": "Klinika",
+      "password": "Şifrə",
+      "confirmPassword": "Şifrəni Təsdiqlə",
+      "complete": "Bitdi",
+      "agreeTerms": "Qeydiyyatdan keçməklə, şərtlər və publik qaydalar ilə razılaşıram. Şərtlərlə razıyam."
+    },
+    "patientCompleteRegistration": {
+      "accountInfo": "Hesab məlumatları",
+      "firstName": "Ad",
+      "lastName": "Soyad",
+      "fatherName": "Ata adı",
+      "phoneNumber": "Telefon nömrəsi",
+      "birthDate": "Doğum tarixi",
+      "gender": "Cins",
+      "selectGender": "Cins seçin",
+      "male": "Kişi",
+      "female": "Qadın",
+      "address": "Ünvan",
+      "password": "Şifrə",
+      "confirmPassword": "Şifrəni Təsdiqlə",
+      "complete": "Bitdi",
+      "agreeTerms": "Qeydiyyatdan keçməklə, şərtlər və publik qaydalar ilə razılaşıram. Şərtlərlə razıyam."
+    },
+    "auth": "Pasientləriniz kağızlar üzərində deyil, bir klik qədər yaxın olsun!",
+    "forgetPassword": {
+      "resetPassword": "Şifrəni yenilə",
+      "next": "Növbəti",
+      "back": "Geri"
+    },
+    "addPatient": {
+      "personalInfo": "Şəxsi məlumatlar",
+      "name": "Ad",
+      "surname": "Soyad",
+      "fathersName": "Ata adı",
+      "phoneNumberNotAvailable": "Telefon nömrəsi mövcud deyil",
+      "birthday": "Doğum tarixi",
+      "gender": "Cins",
+      "select": "Seç",
+      "male": "Kişi",
+      "female": "Qadın",
+      "address": "Ünvan",
+      "email": "Email",
+      "insurance": "Sığorta",
+      "doctorReferral": "Həkim göndərişi",
+      "save": "Yadda saxla",
+      "makeAppointment": "Randevu təyin et"
+    },
+    "newCards": {
+      "newPatient": "Pasiyent",
+      "newTreatment": "Müalicə",
+      "newAppointment": "Randevu"
+    },
+    "generalStatistics": {
+      "header": "Ümumi statistika",
+      "appointments": "Randevular",
+      "treatments": "Müalicələr",
+      "patients": "Pasiyentlər"
+    },
+    "navbar": {
+      "home": "Ana Səhifə",
+      "patients": "Pasiyentlər",
+      "calendar": "Təqvim",
+      "treatments": "Müalicələr",
+      "appointments": "Randevular",
+      "statistics": "Statistika",
+      "profile": "Profil",
+      "logout": "Çıxış"
+    },
+    "statisticButtonGroup": {
+      "monthly": "Aylıq",
+      "allTime": "Bütün zamanlar"
+    },
+    "statisticGeneralStatistics": {
+      "header": "Ümumi statistika",
+      "appointments": "Randevular",
+      "treatments": "Müalicələr",
+      "patients": "Pasiyentlər"
+    },
+    "patientsComeFrom": {
+      "header": "Pasiyentlərin gəldiyi yerlər",
+      "socialMedia": "Sosial Media",
+      "doctorReferral": "Həkim göndərişi",
+      "clinicReferral": "Klinika göndərişi",
+      "personal": "Şövbə"
+    },
+    "patients": {
+      "header": "Pasiyentlər",
+      "newPatient": "Yeni Pasiyent",
+      "fullName": "Tam Adı",
+      "phone": "Telefon",
+      "gender": "Cins",
+      "age": "Yaş",
+      "action": "Əməliyyat",
+      "male": "Kişi",
+      "female": "Qadın"
+    },
+    "todayAppointments": {
+      "header": "Bugünkü Randevular",
+      "noData": "Bu günə randevu yoxdur",
+      "statuses": {
+        "finished": "Bitmiş",
+        "pending": "Gözlənilir",
+        "cancelled": "Ləğv Edilmiş"
+      }
+    },
+    "homeVideo": {
+      "video": "Video",
+      "description": "Dockpoint-dan istifadə təlimatları ilə tanış olun"
+    },
+    "patientSelect": "Pasiyentlər",
+    "addTreatment": {
+      "header": "Müalicə məlumatları",
+      "patientLabel": "Pasiyent",
+      "serviceLabel": "Xidmət və Prosedur",
+      "diagnosisLabel": "Diaqnoz",
+      "medicinesLabel": "Dərmanlar",
+      "examinationQuestionnaire": "Müayinə Anketi",
+      "documentsLabel": "Sənədlər",
+      "uploadDocument": "Sənəd Yüklə",
+      "saveButton": "Yadda saxla",
+      "nextCheckupButton": "Növbəti Yoxlama",
+      "sendButton": "Göndər",
+      "errors": {
+        "patientRequired": "Pasiyent tələb olunur",
+        "serviceRequired": "Xidmət və Prosedur tələb olunur",
+        "diagnosisRequired": "Ən azı bir diaqnoz tələb olunur",
+        "medicineRequired": "Ən azı bir dərman tələb olunur"
+      }
+    },
+    "diagnoseSelect": {
+      "placeholder": "Diaqnozlar",
+      "noOptionsMessage": {
+        "default": "Seçim yoxdur",
+        "withInput": "Seçim yoxdur, əlavə etmək üçün Enter düyməsini basın"
+      }
+    },
+    "serviceProcedureSelect": "Xidmət və ya prosedurlar",
+    "medicineSelect": "Dərmanlar",
+    "filterDrawer": {
+      "header": "Müalicələri Filtrlə",
+      "applyFilterButton": "Filtrlə",
+      "cancelButton": "Ləğv et"
+    },
+    "treatments": {
+      "header": "Müalicələr",
+      "newTreatmentButton": "+ Yeni Müalicə",
+      "tableHeaders": {
+        "patient": "Pasiyent",
+        "date": "Tarix",
+        "service": "Xidmət və Prosedur",
+        "diagnosis": "Diaqnoz",
+        "action": "Əməliyyat"
+      }
+    },
+    "showTreatment": {
+      "header": "Müalicə məlumatları",
+      "patientNameLabel": "Pasiyentin Adı",
+      "serviceLabel": "Xidmət",
+      "diagnosisLabel": "Diaqnoz",
+      "medicinesLabel": "Dərmanlar",
+      "treatmentFormsLabel": "Müalicə Formları",
+      "documentsLabel": "Sənədlər",
+      "documentLinkText": "sənəd",
+      "printButton": "Çap et"
+    },
+    "newAppointment": {
+      "title": "Yeni randevu",
+      "patientLabel": "Pasiyent",
+      "serviceLabel": "Xidmət",
+      "hospitalLabel": "Xəstəxana",
+      "dateLabel": "Tarix",
+      "timeLabel": "Vaxt",
+      "notSelected": "Seçilməyib",
+      "appealLabel": "Müraciət",
+      "socialMedia": "Sosial Media",
+      "doctorReferral": "Həkim göndərişi",
+      "clinicReferral": "Klinika göndərişi",
+      "personal": "Şövbə",
+      "addButton": "Əlavə et",
+      "cancelButton": "Ləğv et",
+      "saveButton": "Yadda saxla",
+      "errors": {
+        "patientRequired": "Pasiyent tələb olunur",
+        "serviceRequired": "Xidmət və Prosedur tələb olunur",
+        "hospitalRequired": "Xəstəxana tələb olunur",
+        "dateRequired": "Tarix tələb olunur",
+        "timeRequired": "Vaxt tələb olunur",
+        "appealRequired": "Müraciət tələb olunur"
+      }
+    },
+    "editAppointment": {
+      "title": "Randevu redaktə et",
+      "hospitalLabel": "Xəstəxana",
+      "timeLabel": "Vaxt",
+      "notSelected": "Seçilməyib",
+      "appealLabel": "Müraciət",
+      "socialMedia": "Sosial Media",
+      "doctorReferral": "Həkim göndərişi",
+      "clinicReferral": "Klinika göndərişi",
+      "personal": "Şövbə",
+      "status": "Status",
+      "finished": "Bitmiş",
+      "pending": "Gözlənilir",
+      "cancelled": "Ləğv Edilmiş",
+      "updateButton": "Redaktə et",
+      "deleteButton": "Sil"
+    },
+    "appointments": {
+      "header": "Randevular",
+      "addAppointmentButton": "+ Randevu əlavə et",
+      "fullName": "Tam Adı",
+      "phone": "Telefon",
+      "service": "Xidmət və Prosedur",
+      "date": "Tarix",
+      "time": "Vaxt",
+      "hospital": "Xəstəxana",
+      "status": "Status",
+      "action": "Əməliyyat",
+      "statuses": {
+        "pending": "Gözlənilir",
+        "finished": "Bitmiş",
+        "cancelled": "Ləğv Edilmiş"
+      },
+      "tabs": {
+        "appointments": "Randevular",
+        "requests": "Randevu Sorğuları"
+      },
+      "requests": {
+        "header": "Randevu Sorğuları",
+        "subheader": "Pasiyent randevu sorğularını nəzərdən keçirin və cavablayın",
+        "table": {
+          "patient": "Pasiyent",
+          "specialty": "İxtisas",
+          "preferredDate": "Tarix",
+          "preferredTime": "Vaxt",
+          "urgency": "Təciliyyət",
+          "status": "Status",
+          "actions": "Əməliyyatlar"
+        },
+        "empty": "Randevu sorğusu tapılmadı",
+        "viewDetails": "Ətraflı bax",
+        "approve": "Təsdiqlə",
+        "reject": "Rədd et",
+        "approvedMark": "✓ Təsdiqləndi",
+        "rejectedMark": "✗ Rədd edildi"
+      },
+      "requestDetails": {
+        "title": "Randevu Sorğusunun Təfərrüatları",
+        "patientInfo": "Pasiyent Məlumatları",
+        "name": "Ad",
+        "email": "Email",
+        "phone": "Telefon",
+        "requestInfo": "Sorğu Məlumatları",
+        "preferredDoctor": "Üstünlük verilən həkim",
+        "anyDoctor": "İstənilən uyğun həkim",
+        "preferredDate": "Tarix",
+        "preferredTime": "Vaxt",
+        "urgency": "Təciliyyət",
+        "symptoms": "Simptomlar/Səbəb",
+        "notes": "Qeydlər",
+        "additionalNotes": "Əlavə qeydlər",
+        "status": "Status",
+        "approved": "Sorğu təsdiqləndi - Randevu təyin olundu",
+        "rejected": "Sorğu rədd edildi",
+        "confirmedDate": "Təsdiqlənmiş Tarix",
+        "confirmedTime": "Təsdiqlənmiş Vaxt",
+        "createdInfo": "Randevu yaradıldı və Randevular bölməsində görünəcək.",
+        "respondedOn": "Cavab tarixi",
+        "close": "Bağla"
+      },
+      "respondDialog": {
+        "title": "Randevu sorğusuna cavab verin",
+        "statusLabel": "Status",
+        "approve": "Təsdiqlə",
+        "reject": "Rədd et",
+        "responseMessage": "Cavab Mesajı",
+        "responsePlaceholder": "Pasiyentə cavab yazın",
+        "confirmedDate": "Təsdiqlənmiş Tarix",
+        "confirmedTime": "Təsdiqlənmiş Vaxt",
+        "cancel": "Ləğv et",
+        "submit": "Göndər"
+      }
+    },
+    "profileInfo": {
+      "hospitalLabel": "Xəstəxana",
+      "emailLabel": "Email",
+      "specializationLabel": "İxtisas",
+      "phoneLabel": "Telefon",
+      "workPhoneLabel": "İş Telefonu",
+      "empty": "boş"
+    },
+    "appointmentOptions": {
+      "smsSendingLabel": "Randevu SMS göndərilməsi",
+      "immediateOption": "Dərhal",
+      "oneDayBeforeOption": "Bir Gün Əvvəl",
+      "durationLabel": "Randevu Müddəti"
+    },
+    "treatmentOptions": {
+      "treatmentFormTitle": "Müalicə Formu",
+      "customServicesTitle": "Servislər",
+      "customDiagnosesTitle": "Diaqnozlar",
+      "medicinesTitle": "Dərmanlar"
+    },
+    "editProfile": {
+      "header": "Şəxsi məlumatlar",
+      "fullNameLabel": "Tam Adı",
+      "emailLabel": "Email",
+      "phoneLabel": "Telefon",
+      "changePasswordButton": "Şifrəni dəyişdir",
+      "workPhoneLabel": "İş Telefonu",
+      "hospitalLabel": "Xəstəxana",
+      "specializationLabel": "İxtisas",
+      "uploadPhotoButton": "Profil Şəklini Yüklə",
+      "saveButton": "Yadda saxla"
+    },
+    "changePassword": {
+      "header": "Şifrəni dəyişdir",
+      "currentPasswordLabel": "Cari Şifrə",
+      "newPasswordLabel": "Yeni Şifrə",
+      "newPasswordConfirmLabel": "Yeni Şifrəni Təsdiq Et",
+      "saveButton": "Yadda saxla",
+      "successMessage": "Şifrə uğurla dəyişdirildi!",
+      "errorMessage": {
+        "passwordMismatch": "Yeni şifrə və təsdiq uyğun deyil!",
+        "passwordLength": "Şifrə ən azı 6 simvoldan ibarət olmalıdır!"
+      }
+    },
+    "workingHours": {
+      "title": "İş Saatlarının İdarə Edilməsi",
+      "description": "Həftənin hər günü üçün iş saatlarını təyin edin. Pasiyentlər yalnız bu saatlarda randevu ala biləcəklər.",
+      "appointmentDurationTitle": "Randevu Müddəti *",
+      "appointmentDurationDesc": "Bütün randevular üçün standart müddəti təyin edin. Bu, hər randevunun nə qədər davam edəcəyini və növbəti randevunun nə vaxt planlaşdırıla biləcəyini müəyyən edir.",
+      "durationLabel": "Müddət",
+      "options": {
+        "min15": "15 dəqiqə",
+        "min30": "30 dəqiqə",
+        "min45": "45 dəqiqə",
+        "h1": "1 saat",
+        "h1_5": "1.5 saat",
+        "h2": "2 saat"
+      },
+      "days": {
+        "monday": "Bazar ertəsi",
+        "tuesday": "Çərşənbə axşamı",
+        "wednesday": "Çərşənbə",
+        "thursday": "Cümə axşamı",
+        "friday": "Cümə",
+        "saturday": "Şənbə",
+        "sunday": "Bazar"
+      },
+      "startTime": "Başlama vaxtı",
+      "endTime": "Bitmə vaxtı",
+      "notWorkingOn": "Bu gün işləmirsiniz:",
+      "profileNotLoaded": "Profil məlumatları yüklənmədi. Zəhmət olmasa səhifəni yeniləyin.",
+      "updatedSuccess": "İş saatları uğurla yeniləndi!",
+      "save": "İş Saatlarını Yadda saxla",
+      "saving": "Yadda saxlanılır..."
+    },
+    "patientDashboard": {
+      "profile": {
+        "title": "Mənim Profilim",
+        "editProfile": "Profili Redaktə Et",
+        "personalInformation": "Şəxsi Məlumatlar",
+        "fullName": "Tam Ad",
+        "email": "Email",
+        "fatherName": "Ata Adı",
+        "phone": "Telefon",
+        "dateOfBirth": "Doğum Tarixi",
+        "gender": "Cins",
+        "address": "Ünvan",
+        "emergencyContact": "Təcili Əlaqə",
+        "bloodType": "Qan Qrupu",
+        "allergies": "Allergiyalar",
+        "medicalConditions": "Tibbi Vəziyyətlər",
+        "save": "Yadda Saxla",
+        "cancel": "Ləğv Et",
+        "saving": "Yadda Saxlanılır...",
+        "patient": "Pasiyent"
+      },
+      "appointments": {
+        "title": "Mənim Randevularım",
+        "subtitle": "Təsdiqlənmiş və tələb edilmiş randevularınızı idarə edin",
+        "myAppointments": "Mənim Randevularım",
+        "requestAppointment": "Randevu Tələb Et",
+        "noAppointments": "Bu günə randevu yoxdur",
+        "noAppointmentsScheduled": "Bu gün üçün təyin edilmiş randevu yoxdur",
+        "appointmentRequest": "Randevu Tələbi",
+        "notAssigned": "Təyin Edilməyib",
+        "scheduled": "Təyin Edilib",
+        "confirmed": "Təsdiqlənib",
+        "cancelled": "Ləğv Edilib",
+        "viewDetails": "Ətraflı Bax",
+        "loading": "Yüklənir...",
+        "noTreatmentsFound": "Müalicə tapılmadı"
+      },
+      "treatments": {
+        "title": "Mənim Müalicələrim",
+        "doctor": "Həkim",
+        "diagnosis": "Diaqnoz",
+        "service": "Xidmət",
+        "medicines": "Dərmanlar",
+        "date": "Tarix",
+        "status": "Status",
+        "actions": "Əməliyyatlar",
+        "completed": "Tamamlanıb",
+        "ongoing": "Davam Edir",
+        "cancelled": "Ləğv Edilib",
+        "unknown": "Naməlum"
+      },
+      "statistics": {
+        "title": "Sağlamlıq Ümumi Baxışı",
+        "myAppointments": "Mənim Randevularım",
+        "totalTreatments": "Ümumi Müalicələr",
+        "completed": "Tamamlanıb"
+      },
+      "requestAppointment": {
+        "title": "Yeni Randevu Tələb Et",
+        "subtitle": "Sağlamlıq xidməti təminatçısı ilə randevu tələb etmək üçün aşağıdakı formu doldurun",
+        "specialty": "İxtisas",
+        "selectSpecialty": "İxtisas seçin",
+        "doctor": "Həkim",
+        "selectDoctor": "Həkim seçin",
+        "anyDoctor": "İstənilən uyğun həkim",
+        "preferredDate": "Üstünlük verilən tarix",
+        "preferredTime": "Üstünlük verilən vaxt",
+        "urgencyLevel": "Təciliyyət səviyyəsi",
+        "selectUrgency": "Təciliyyət səviyyəsini seçin",
+        "symptoms": "Simptomlar / Ziyarət səbəbi",
+        "symptomsPlaceholder": "Simptomlarınızı, narahatlıqlarınızı və ya randevu səbəbinizi təsvir edin",
+        "symptomsHelper": "Simptomlarınızı, ağrı səviyyəsini, müddətini və digər əlaqəli təfərrüatları təsvir edin...",
+        "additionalNotes": "Əlavə qeydlər (İstəyə bağlı)",
+        "notesPlaceholder": "Əlavə məlumat, tibbi tarix, dərmanlar və ya xüsusi tələblər...",
+        "resetForm": "Formu Sıfırla",
+        "submitRequest": "Tələbi Göndər",
+        "submitting": "Göndərilir...",
+        "successMessage": "Randevu tələbiniz uğurla göndərildi! 24-48 saat ərzində cavab alacaqsınız.",
+        "urgencyLevels": {
+          "low": "Aşağı - Rutin yoxlama",
+          "medium": "Orta - Təcili olmayan narahatlıq",
+          "high": "Yüksək - Təcili tibbi məsələ",
+          "urgent": "Təcili - Dərhal diqqət tələb olunur"
+        },
+        "whatHappensNext": "Bundan sonra nə baş verir?",
+        "reviewProcess": "• Randevu tələbiniz tibb heyəti tərəfindən nəzərdən keçiriləcək",
+        "responseTime": "• 24-48 saat ərzində cavab alacaqsınız",
+        "approvalProcess": "• Təsdiqlənərsə, son randevu təfərrüatları ilə təsdiq alacaqsınız",
+        "trackingInfo": "• Tələbinizin statusunu \"Randevular\" bölməsində izləyə bilərsiniz"
+      },
+      "appointmentTabs": {
+        "confirmedAppointments": "Təsdiqlənmiş Randevular",
+        "requestedAppointments": "Tələb Edilmiş Randevular"
+      },
+      "appointmentTable": {
+        "requestDate": "Tələb Tarixi",
+        "specialty": "İxtisas",
+        "preferredDate": "Üstünlük Verilən Tarix",
+        "preferredTime": "Üstünlük Verilən Vaxt",
+        "urgency": "Təciliyyət",
+        "noConfirmedAppointments": "Təsdiqlənmiş randevu tapılmadı",
+        "noAppointmentRequests": "Randevu tələbi tapılmadı",
+        "viewDetails": "Ətraflı Bax",
+        "cancelRequest": "Tələbi Ləğv Et"
+      }
+    }
+  },
+  "en": {
+    "header": {
+      "hello": "Hello",
+      "profile": "Profile",
+      "logout": "Logout"
+    },
+    "login": {
+      "welcome": "Welcome",
+      "loginPrompt": "Please log in to continue.",
+      "password": "Password",
+      "login": "Login",
+      "registerPrompt": "Don't have an account?",
+      "registerLink": "Register",
+      "forgetPassword": "Forget Password?",
+      "patientLogin": "Patient Login",
+      "doctorTitle": "Doctor Login",
+      "areYouPatient": "Are you a patient?"
+    },
+    "patientLogin": {
+      "welcome": "Welcome",
+      "loginPrompt": "Please log in to continue.",
+      "password": "Password",
+      "login": "Login",
+      "registerPrompt": "Don't have an account?",
+      "registerLink": "Register",
+      "forgetPassword": "Forget Password?",
+      "doctorLogin": "Doctor Login",
+      "patientTitle": "Patient Login",
+      "areYouDoctor": "Are you a doctor?"
+    },
+    "email": "Email",
+    "register": {
+      "createAccount": "Create Account",
+      "next": "Next",
+      "haveAccount": "Already have an account?",
+      "loginLink": "Login",
+      "patientRegister": "Patient Registration"
+    },
+    "patientRegister": {
+      "createAccount": "Create Account",
+      "next": "Next",
+      "haveAccount": "Already have an account?",
+      "loginLink": "Login",
+      "doctorRegister": "Doctor Registration"
+    },
+    "twoStepVerification": {
+      "verifyNumber": "Verify Email",
+      "enterCode": "Enter the 4-digit code sent to your email.",
+      "next": "Next",
+      "resendCode": "Resend Code",
+      "click": "click",
+      "back": "Back"
+    },
+    "patientTwoStepVerification": {
+      "verifyNumber": "Verify Email",
+      "enterCode": "Enter the 4-digit code sent to your email.",
+      "next": "Next",
+      "resendCode": "Resend Code",
+      "click": "click",
+      "back": "Back"
+    },
+    "completeRegistration": {
+      "accountInfo": "Account Information",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "clinic": "Clinic",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "complete": "Complete",
+      "agreeTerms": "By registering, I agree to the terms and public offer. I agree to the terms."
+    },
+    "patientCompleteRegistration": {
+      "accountInfo": "Account Information",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "fatherName": "Father's Name",
+      "phoneNumber": "Phone Number",
+      "birthDate": "Birth Date",
+      "gender": "Gender",
+      "selectGender": "Select Gender",
+      "male": "Male",
+      "female": "Female",
+      "address": "Address",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "complete": "Complete",
+      "agreeTerms": "By registering, I agree to the terms and public offer. I agree to the terms."
+    },
+    "auth": "Have your patients close at hand, not on paper!",
+    "forgetPassword": {
+      "resetPassword": "Reset Password",
+      "next": "Next",
+      "back": "Back"
+    },
+    "addPatient": {
+      "personalInfo": "Personal information",
+      "name": "Name",
+      "surname": "Surname",
+      "fathersName": "Father's name",
+      "phoneNumberNotAvailable": "Phone number not available",
+      "birthday": "Birthday",
+      "gender": "Gender",
+      "select": "Select",
+      "male": "Male",
+      "female": "Female",
+      "address": "Address",
+      "email": "Email",
+      "insurance": "Insurance",
+      "doctorReferral": "Doctor referral",
+      "save": "Save",
+      "makeAppointment": "Make an appointment"
+    },
+    "newCards": {
+      "newPatient": "Patient",
+      "newTreatment": "Treatment",
+      "newAppointment": "Appointment"
+    },
+    "generalStatistics": {
+      "header": "General statistics",
+      "appointments": "Appointments",
+      "treatments": "Treatments",
+      "patients": "Patients"
+    },
+    "navbar": {
+      "home": "Home",
+      "patients": "Patients",
+      "calendar": "Calendar",
+      "treatments": "Treatments",
+      "appointments": "Appointments",
+      "statistics": "Statistics",
+      "profile": "Profile",
+      "logout": "Logout"
+    },
+    "statisticButtonGroup": {
+      "monthly": "Monthly",
+      "allTime": "All time"
+    },
+    "statisticGeneralStatistics": {
+      "header": "General statistics",
+      "appointments": "Appointments",
+      "treatments": "Treatments",
+      "patients": "Patients"
+    },
+    "patientsComeFrom": {
+      "header": "Patients come from",
+      "socialMedia": "Social Media",
+      "doctorReferral": "Doctor Referral",
+      "clinicReferral": "Clinic Referral",
+      "personal": "Personal"
+    },
+    "patients": {
+      "header": "Patients",
+      "newPatient": "New Patient",
+      "fullName": "Full Name",
+      "phone": "Phone",
+      "gender": "Gender",
+      "age": "Age",
+      "action": "Action",
+      "male": "Male",
+      "female": "Female"
+    },
+    "todayAppointments": {
+      "header": "Today's Appointments",
+      "noData": "No appointments for today",
+      "statuses": {
+        "finished": "Finished",
+        "pending": "Pending",
+        "cancelled": "Cancelled"
+      }
+    },
+    "homeVideo": {
+      "video": "Video",
+      "description": "Learn how to use Dockpoint"
+    },
+    "patientSelect": "Search patient",
+    "addTreatment": {
+      "header": "Treatment Information",
+      "patientLabel": "Patient",
+      "serviceLabel": "Service & Procedure",
+      "diagnosisLabel": "Diagnosis",
+      "medicinesLabel": "Medicines",
+      "examinationQuestionnaire": "Examination Questionnaire",
+      "documentsLabel": "Documents",
+      "uploadDocument": "Upload Document",
+      "saveButton": "Save",
+      "nextCheckupButton": "Next Checkup",
+      "sendButton": "Send",
+      "errors": {
+        "patientRequired": "Patient is required",
+        "serviceRequired": "Service & Procedure is required",
+        "diagnosisRequired": "At least one Diagnosis is required",
+        "medicineRequired": "At least one Medicine is required"
+      }
+    },
+    "diagnoseSelect": {
+      "placeholder": "Search diagnosis",
+      "noOptionsMessage": {
+        "default": "No options",
+        "withInput": "No options, press Enter to add"
+      }
+    },
+    "serviceProcedureSelect": "Search service or procedure",
+    "medicineSelect": "Search medicines",
+    "filterDrawer": {
+      "header": "Filter Treatments",
+      "applyFilterButton": "Apply Filter",
+      "cancelButton": "Cancel"
+    },
+    "treatments": {
+      "header": "Treatments",
+      "newTreatmentButton": "+ New Treatment",
+      "tableHeaders": {
+        "patient": "Patient",
+        "date": "Date",
+        "service": "Service & Procedure",
+        "diagnosis": "Diagnosis",
+        "action": "Action"
+      }
+    },
+    "showTreatment": {
+      "header": "Treatment Information",
+      "patientNameLabel": "Patient Name",
+      "serviceLabel": "Service",
+      "diagnosisLabel": "Diagnosis",
+      "medicinesLabel": "Medicines",
+      "treatmentFormsLabel": "Treatment Forms",
+      "documentsLabel": "Documents",
+      "documentLinkText": "document",
+      "printButton": "Print"
+    },
+    "newAppointment": {
+      "title": "New appointment",
+      "patientLabel": "Patient",
+      "serviceLabel": "Service",
+      "hospitalLabel": "Hospital",
+      "dateLabel": "Date",
+      "timeLabel": "Time",
+      "notSelected": "Not selected",
+      "appealLabel": "Appeal",
+      "socialMedia": "Social Media",
+      "doctorReferral": "Doctor Referral",
+      "clinicReferral": "Clinic Referral",
+      "personal": "Personal",
+      "addButton": "Add",
+      "cancelButton": "Cancel",
+      "saveButton": "Save",
+      "errors": {
+        "patientRequired": "Patient is required",
+        "serviceRequired": "Service & Procedure is required",
+        "hospitalRequired": "Hospital required",
+        "dateRequired": "Date required",
+        "timeRequired": "Time required",
+        "appealRequired": "Appeal required"
+      }
+    },
+    "editAppointment": {
+      "title": "Edit Appointment",
+      "hospitalLabel": "Hospital",
+      "timeLabel": "Time",
+      "notSelected": "Not selected",
+      "appealLabel": "Appeal",
+      "socialMedia": "Social Media",
+      "doctorReferral": "Doctor Referral",
+      "clinicReferral": "Clinic Referral",
+      "personal": "Personal",
+      "status": "Status",
+      "finished": "Finished",
+      "pending": "Pending",
+      "cancelled": "Cancelled",
+      "updateButton": "Edit",
+      "deleteButton": "Delete"
+    },
+    "appointments": {
+      "header": "Appointments",
+      "addAppointmentButton": "+ Add Appointment",
+      "fullName": "Full Name",
+      "phone": "Phone",
+      "service": "Service & Procedure",
+      "date": "Date",
+      "time": "Time",
+      "hospital": "Hospital",
+      "status": "Status",
+      "action": "Action",
+      "statuses": {
+        "finished": "Finished",
+        "pending": "Pending",
+        "cancelled": "Cancelled"
+      },
+      "tabs": {
+        "appointments": "Appointments",
+        "requests": "Appointment Requests"
+      },
+      "requests": {
+        "header": "Appointment Requests",
+        "subheader": "Review and respond to patient appointment requests",
+        "table": {
+          "patient": "Patient",
+          "specialty": "Specialty",
+          "preferredDate": "Preferred Date",
+          "preferredTime": "Preferred Time",
+          "urgency": "Urgency",
+          "status": "Status",
+          "actions": "Actions"
+        },
+        "empty": "No appointment requests found",
+        "viewDetails": "View Details",
+        "approve": "Approve",
+        "reject": "Reject",
+        "approvedMark": "✓ Approved",
+        "rejectedMark": "✗ Rejected"
+      },
+      "requestDetails": {
+        "title": "Appointment Request Details",
+        "patientInfo": "Patient Information",
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "requestInfo": "Request Information",
+        "preferredDoctor": "Preferred Doctor",
+        "anyDoctor": "Any available doctor",
+        "preferredDate": "Preferred Date",
+        "preferredTime": "Preferred Time",
+        "urgency": "Urgency Level",
+        "symptoms": "Symptoms/Reason",
+        "notes": "Notes",
+        "additionalNotes": "Additional Notes",
+        "status": "Status",
+        "approved": "Request Approved - Appointment Scheduled",
+        "rejected": "Request Rejected",
+        "confirmedDate": "Confirmed Date",
+        "confirmedTime": "Confirmed Time",
+        "createdInfo": "The appointment has been created and will appear in your Appointments tab.",
+        "respondedOn": "Responded on",
+        "close": "Close"
+      },
+      "respondDialog": {
+        "title": "Respond to Appointment Request",
+        "statusLabel": "Status",
+        "approve": "Approve",
+        "reject": "Reject",
+        "responseMessage": "Response Message",
+        "responsePlaceholder": "Provide a response to the patient",
+        "confirmedDate": "Confirmed Date",
+        "confirmedTime": "Confirmed Time",
+        "cancel": "Cancel",
+        "submit": "Submit Response"
+      }
+    },
+    "profileInfo": {
+      "hospitalLabel": "Hospital",
+      "emailLabel": "Email",
+      "specializationLabel": "Specialization",
+      "phoneLabel": "Phone",
+      "workPhoneLabel": "Work Phone",
+      "empty": "empty"
+    },
+    "appointmentOptions": {
+      "smsSendingLabel": "Appointment SMS sending",
+      "immediateOption": "Immediate",
+      "oneDayBeforeOption": "One Day Before",
+      "durationLabel": "Appointment Duration"
+    },
+    "treatmentOptions": {
+      "treatmentFormTitle": "Treatment Form",
+      "customServicesTitle": "Custom Services",
+      "customDiagnosesTitle": "Custom Diagnoses",
+      "medicinesTitle": "Medicines"
+    },
+    "editProfile": {
+      "header": "Personal Information",
+      "fullNameLabel": "Full Name",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "changePasswordButton": "Change Password",
+      "workPhoneLabel": "Work Phone",
+      "hospitalLabel": "Hospital",
+      "specializationLabel": "Specialization",
+      "uploadPhotoButton": "Upload Profile Photo",
+      "saveButton": "Save"
+    },
+    "changePassword": {
+      "header": "Change Password",
+      "currentPasswordLabel": "Current Password",
+      "newPasswordLabel": "New Password",
+      "newPasswordConfirmLabel": "New Password Confirm",
+      "saveButton": "Save",
+      "successMessage": "Password changed successfully!",
+      "errorMessage": {
+        "passwordMismatch": "New password and confirmation do not match!",
+        "passwordLength": "Password must be at least 6 characters long!"
+      }
+    },
+    "workingHours": {
+      "title": "Working Hours Management",
+      "description": "Set your working hours for each day of the week. Patients will only be able to book appointments during these hours.",
+      "appointmentDurationTitle": "Appointment Duration *",
+      "appointmentDurationDesc": "Set the standard duration for all appointments. This determines how long each appointment slot lasts and affects when the next appointment can be scheduled.",
+      "durationLabel": "Duration",
+      "options": {
+        "min15": "15 minutes",
+        "min30": "30 minutes",
+        "min45": "45 minutes",
+        "h1": "1 hour",
+        "h1_5": "1.5 hours",
+        "h2": "2 hours"
+      },
+      "days": {
+        "monday": "Monday",
+        "tuesday": "Tuesday",
+        "wednesday": "Wednesday",
+        "thursday": "Thursday",
+        "friday": "Friday",
+        "saturday": "Saturday",
+        "sunday": "Sunday"
+      },
+      "startTime": "Start Time",
+      "endTime": "End Time",
+      "notWorkingOn": "Not working on",
+      "profileNotLoaded": "Profile data not loaded. Please refresh the page.",
+      "updatedSuccess": "Working hours updated successfully!",
+      "save": "Save Working Hours",
+      "saving": "Saving..."
+    },
+    "patientDashboard": {
+      "profile": {
+        "title": "My Profile",
+        "editProfile": "Edit Profile",
+        "personalInformation": "Personal Information",
+        "fullName": "Full Name",
+        "email": "Email",
+        "fatherName": "Father Name",
+        "phone": "Phone",
+        "dateOfBirth": "Date of Birth",
+        "gender": "Gender",
+        "address": "Address",
+        "emergencyContact": "Emergency Contact",
+        "bloodType": "Blood Type",
+        "allergies": "Allergies",
+        "medicalConditions": "Medical Conditions",
+        "save": "Save",
+        "cancel": "Cancel",
+        "saving": "Saving...",
+        "patient": "Patient"
+      },
+      "appointments": {
+        "title": "My Appointments",
+        "subtitle": "Manage your confirmed and requested appointments",
+        "myAppointments": "My Appointments",
+        "requestAppointment": "Request Appointment",
+        "noAppointments": "No appointments for today",
+        "noAppointmentsScheduled": "No appointments scheduled for today",
+        "appointmentRequest": "Appointment Request",
+        "notAssigned": "Not Assigned",
+        "scheduled": "Scheduled",
+        "confirmed": "Confirmed",
+        "cancelled": "Cancelled",
+        "viewDetails": "View Details",
+        "loading": "Loading...",
+        "noTreatmentsFound": "No treatments found"
+      },
+      "treatments": {
+        "title": "My Treatments",
+        "doctor": "Doctor",
+        "diagnosis": "Diagnosis",
+        "service": "Service",
+        "medicines": "Medicines",
+        "date": "Date",
+        "status": "Status",
+        "actions": "Actions",
+        "completed": "Completed",
+        "ongoing": "Ongoing",
+        "cancelled": "Cancelled",
+        "unknown": "Unknown"
+      },
+      "statistics": {
+        "title": "My Health Overview",
+        "myAppointments": "My Appointments",
+        "totalTreatments": "Total Treatments",
+        "completed": "Completed"
+      },
+      "requestAppointment": {
+        "title": "Request New Appointment",
+        "subtitle": "Fill out the form below to request an appointment with a healthcare provider",
+        "specialty": "Specialty",
+        "selectSpecialty": "Select Specialty",
+        "doctor": "Doctor",
+        "selectDoctor": "Select Doctor",
+        "anyDoctor": "Any available doctor",
+        "preferredDate": "Preferred Date",
+        "preferredTime": "Preferred Time",
+        "urgencyLevel": "Urgency Level",
+        "selectUrgency": "Select Urgency Level",
+        "symptoms": "Symptoms / Reason for Visit",
+        "symptomsPlaceholder": "Please describe your symptoms, concerns, or reason for the appointment",
+        "symptomsHelper": "Describe your symptoms, pain level, duration, and any relevant details...",
+        "additionalNotes": "Additional Notes (Optional)",
+        "notesPlaceholder": "Any additional information, medical history, medications, or special requests...",
+        "resetForm": "Reset Form",
+        "submitRequest": "Submit Request",
+        "submitting": "Submitting...",
+        "successMessage": "Your appointment request has been submitted successfully! You will receive a response within 24-48 hours.",
+        "urgencyLevels": {
+          "low": "Low - Routine check-up",
+          "medium": "Medium - Non-urgent concern",
+          "high": "High - Urgent medical issue",
+          "urgent": "Urgent - Immediate attention needed"
+        },
+        "whatHappensNext": "What happens next?",
+        "reviewProcess": "• Your appointment request will be reviewed by our medical staff",
+        "responseTime": "• You'll receive a response within 24-48 hours",
+        "approvalProcess": "• If approved, you'll get a confirmation with the final appointment details",
+        "trackingInfo": "• You can track the status of your request in the \"Appointments\" section"
+      },
+      "appointmentTabs": {
+        "confirmedAppointments": "Confirmed Appointments",
+        "requestedAppointments": "Requested Appointments"
+      },
+      "appointmentTable": {
+        "requestDate": "Request Date",
+        "specialty": "Specialty",
+        "preferredDate": "Preferred Date",
+        "preferredTime": "Preferred Time",
+        "urgency": "Urgency",
+        "noConfirmedAppointments": "No confirmed appointments found",
+        "noAppointmentRequests": "No appointment requests found",
+        "viewDetails": "View Details",
+        "cancelRequest": "Cancel Request"
+      }
+    }
+  },
+  "ru": {
+    "header": {
+      "hello": "Привет",
+      "profile": "Профиль",
+      "logout": "Выйти"
+    },
+    "login": {
+      "welcome": "Добро пожаловать",
+      "loginPrompt": "Пожалуйста, войдите, чтобы продолжить.",
+      "password": "Пароль",
+      "login": "Войти",
+      "registerPrompt": "Нет аккаунта?",
+      "registerLink": "Регистрация",
+      "forgetPassword": "Забыли пароль?",
+      "patientLogin": "Вход пациента",
+      "doctorTitle": "Вход врача",
+      "areYouPatient": "Вы пациент?"
+    },
+    "patientLogin": {
+      "welcome": "Добро пожаловать",
+      "loginPrompt": "Пожалуйста, войдите, чтобы продолжить.",
+      "password": "Пароль",
+      "login": "Войти",
+      "registerPrompt": "Нет аккаунта?",
+      "registerLink": "Регистрация",
+      "forgetPassword": "Забыли пароль?",
+      "doctorLogin": "Вход врача",
+      "patientTitle": "Вход пациента",
+      "areYouDoctor": "Вы врач?"
+    },
+    "email": "Email",
+    "register": {
+      "createAccount": "Создать аккаунт",
+      "next": "Далее",
+      "haveAccount": "Уже есть аккаунт?",
+      "loginLink": "Войти",
+      "patientRegister": "Регистрация пациента"
+    },
+    "patientRegister": {
+      "createAccount": "Создать аккаунт",
+      "next": "Далее",
+      "haveAccount": "Уже есть аккаунт?",
+      "loginLink": "Войти",
+      "doctorRegister": "Регистрация врача"
+    },
+    "patientTwoStepVerification": {
+      "verifyNumber": "Подтвердите Email",
+      "enterCode": "Введите 4-значный код, отправленный на ваш email.",
+      "next": "Далее",
+      "resendCode": "Повторно отправить код",
+      "click": "нажмите",
+      "back": "Назад"
+    },
+    "patientCompleteRegistration": {
+      "accountInfo": "Информация об аккаунте",
+      "firstName": "Имя",
+      "lastName": "Фамилия",
+      "fatherName": "Отчество",
+      "phoneNumber": "Номер телефона",
+      "birthDate": "Дата рождения",
+      "gender": "Пол",
+      "selectGender": "Выберите пол",
+      "male": "Мужской",
+      "female": "Женский",
+      "address": "Адрес",
+      "password": "Пароль",
+      "confirmPassword": "Подтвердите пароль",
+      "complete": "Завершить",
+      "agreeTerms": "Регистрируясь, я соглашаюсь с условиями и публичной офертой. Я согласен с условиями."
+    },
+    "twoStepVerification": {
+      "verifyNumber": "Подтвердите Email",
+      "enterCode": "Введите 4-значный код, отправленный на ваш email.",
+      "next": "Далее",
+      "resendCode": "Повторно отправить код",
+      "click": "нажмите",
+      "back": "Назад"
+    },
+    "completeRegistration": {
+      "accountInfo": "Информация об аккаунте",
+      "firstName": "Имя",
+      "lastName": "Фамилия",
+      "clinic": "Клиника",
+      "password": "Пароль",
+      "confirmPassword": "Подтвердить Пароль",
+      "complete": "Завершить",
+      "agreeTerms": "Регистрируясь, я соглашаюсь с условиями и публичной офертой. Я согласен с условиями."
+    },
+    "auth": "Ваши пациенты всегда под рукой, а не на бумаге!",
+    "forgetPassword": {
+      "resetPassword": "Сбросить пароль",
+      "next": "Далее",
+      "back": "Назад"
+    },
+    "addPatient": {
+      "personalInfo": "Личная информация",
+      "name": "Имя",
+      "surname": "Фамилия",
+      "fathersName": "Имя Отца",
+      "phoneNumberNotAvailable": "Номер телефона недоступен",
+      "birthday": "Дата рождения",
+      "gender": "Пол",
+      "select": "Выбрать",
+      "male": "Мужской",
+      "female": "Женский",
+      "address": "Адрес",
+      "email": "Электронная почта",
+      "insurance": "Страхование",
+      "doctorReferral": "Направление от врача",
+      "save": "Сохранить",
+      "makeAppointment": "Назначить встречу"
+    },
+    "newCards": {
+      "newPatient": "Пациент",
+      "newTreatment": "Лечение",
+      "newAppointment": "Встреча"
+    },
+    "generalStatistics": {
+      "header": "Общая статистика",
+      "appointments": "Встречи",
+      "treatments": "Лечения",
+      "patients": "Пациенты"
+    },
+    "navbar": {
+      "home": "Домой",
+      "patients": "Пациенты",
+      "calendar": "Календарь",
+      "treatments": "Лечения",
+      "appointments": "Встречи",
+      "statistics": "Статистика",
+      "profile": "Профиль",
+      "logout": "Выйти"
+    },
+    "statisticButtonGroup": {
+      "monthly": "Ежемесячно",
+      "allTime": "За всё время"
+    },
+    "statisticGeneralStatistics": {
+      "header": "Общая статистика",
+      "appointments": "Встречи",
+      "treatments": "Лечения",
+      "patients": "Пациенты"
+    },
+    "patientsComeFrom": {
+      "header": "Пациенты приходят из",
+      "socialMedia": "Социальные сети",
+      "doctorReferral": "Направление от врача",
+      "clinicReferral": "Направление от клиники",
+      "personal": "Личное"
+    },
+    "patients": {
+      "header": "Пациенты",
+      "newPatient": "Новый Пациент",
+      "fullName": "Полное Имя",
+      "phone": "Телефон",
+      "gender": "Пол",
+      "age": "Возраст",
+      "action": "Действие",
+      "male": "Мужской",
+      "female": "Женский"
+    },
+    "todayAppointments": {
+      "header": "Сегодняшние встречи",
+      "noData": "Нет встреч на сегодня",
+      "statuses": {
+        "finished": "Завершено",
+        "pending": "Ожидается",
+        "cancelled": "Отменено"
+      }
+    },
+    "homeVideo": {
+      "video": "Видео",
+      "description": "Узнайте, как использовать Dockpoint"
+    },
+    "patientSelect": "Поиск пациента",
+    "addTreatment": {
+      "header": "Информация о лечении",
+      "patientLabel": "Пациент",
+      "serviceLabel": "Услуга и Процедура",
+      "diagnosisLabel": "Диагноз",
+      "medicinesLabel": "Лекарства",
+      "examinationQuestionnaire": "Анкета обследования",
+      "documentsLabel": "Документы",
+      "uploadDocument": "Загрузить документ",
+      "saveButton": "Сохранить",
+      "nextCheckupButton": "Следующее обследование",
+      "sendButton": "Отправить",
+      "errors": {
+        "patientRequired": "Пациент обязателен",
+        "serviceRequired": "Услуга и Процедура обязательны",
+        "diagnosisRequired": "Требуется как минимум один диагноз",
+        "medicineRequired": "Требуется как минимум одно лекарство"
+      }
+    },
+    "diagnoseSelect": {
+      "placeholder": "Поиск диагноза",
+      "noOptionsMessage": {
+        "default": "Нет вариантов",
+        "withInput": "Нет вариантов, нажмите Enter, чтобы добавить"
+      }
+    },
+    "serviceProcedureSelect": "Поиск услуги или процедуры",
+    "medicineSelect": "Поиск лекарств",
+    "filterDrawer": {
+      "header": "Фильтр Лечения",
+      "applyFilterButton": "Применить Фильтр",
+      "cancelButton": "Отмена"
+    },
+    "treatments": {
+      "header": "Лечения",
+      "newTreatmentButton": "+ Новое Лечение",
+      "tableHeaders": {
+        "patient": "Пациент",
+        "date": "Дата",
+        "service": "Услуга и Процедура",
+        "diagnosis": "Диагноз",
+        "action": "Действие"
+      }
+    },
+    "showTreatment": {
+      "header": "Информация о рецепте",
+      "patientNameLabel": "Имя пациента",
+      "serviceLabel": "Услуга",
+      "diagnosisLabel": "Диагноз",
+      "medicinesLabel": "Лекарства",
+      "treatmentFormsLabel": "Формы лечения",
+      "documentsLabel": "Документы",
+      "documentLinkText": "документ",
+      "printButton": "Печать"
+    },
+    "newAppointment": {
+      "title": "Новая встреча",
+      "patientLabel": "Пациент",
+      "serviceLabel": "Услуга",
+      "hospitalLabel": "Больница",
+      "dateLabel": "Дата",
+      "timeLabel": "Время",
+      "notSelected": "Не выбрано",
+      "appealLabel": "Обращение",
+      "socialMedia": "Социальные сети",
+      "doctorReferral": "Направление от врача",
+      "clinicReferral": "Направление от клиники",
+      "personal": "Отдел",
+      "addButton": "Добавить",
+      "cancelButton": "Отмена",
+      "saveButton": "Сохранить",
+      "errors": {
+        "patientRequired": "Пациент обязателен",
+        "serviceRequired": "Услуга и Процедура обязательны",
+        "hospitalRequired": "Требуется больница",
+        "dateRequired": "Требуемая дата",
+        "timeRequired": "Необходимое время",
+        "appealRequired": "Требуется апелляция"
+      }
+    },
+    "editAppointment": {
+      "title": "Редактировать встречу",
+      "hospitalLabel": "Больница",
+      "timeLabel": "Время",
+      "notSelected": "Не выбрано",
+      "appealLabel": "Обращение",
+      "socialMedia": "Социальные сети",
+      "doctorReferral": "Həkim göndərişi",
+      "clinicReferral": "Направление от клиники",
+      "personal": "Отдел",
+      "status": "Положение дел",
+      "finished": "Завершено",
+      "pending": "Ожидается",
+      "cancelled": "Отменено",
+      "updateButton": "Редактировать",
+      "deleteButton": "Удалить"
+    },
+    "appointments": {
+      "header": "Встречи",
+      "addAppointmentButton": "+ Добавить Встречу",
+      "fullName": "Полное Имя",
+      "phone": "Телефон",
+      "service": "Услуга и Процедура",
+      "date": "Дата",
+      "time": "Время",
+      "hospital": "Больница",
+      "status": "Статус",
+      "action": "Действие",
+      "statuses": {
+        "pending": "Ожидается",
+        "finished": "Завершено",
+        "cancelled": "Отменено"
+      },
+      "tabs": {
+        "appointments": "Встречи",
+        "requests": "Запросы на встречу"
+      },
+      "requests": {
+        "header": "Запросы на встречу",
+        "subheader": "Просмотрите и ответьте на запросы пациентов на встречу",
+        "table": {
+          "patient": "Пациент",
+          "specialty": "Специальность",
+          "preferredDate": "Дата",
+          "preferredTime": "Время",
+          "urgency": "Срочность",
+          "status": "Статус",
+          "actions": "Действия"
+        },
+        "empty": "Запросы на встречу не найдены",
+        "viewDetails": "Подробнее",
+        "approve": "Одобрить",
+        "reject": "Отклонить",
+        "approvedMark": "✓ Одобрено",
+        "rejectedMark": "✗ Отклонено"
+      },
+      "requestDetails": {
+        "title": "Детали запроса на встречу",
+        "patientInfo": "Информация о пациенте",
+        "name": "Имя",
+        "email": "Электронная почта",
+        "phone": "Телефон",
+        "requestInfo": "Информация о запросе",
+        "preferredDoctor": "Предпочитаемый врач",
+        "anyDoctor": "Любой подходящий врач",
+        "preferredDate": "Дата",
+        "preferredTime": "Время",
+        "urgency": "Срочность",
+        "symptoms": "Симптомы/Причина",
+        "notes": "Заметки",
+        "additionalNotes": "Дополнительные заметки",
+        "status": "Статус",
+        "approved": "Запрос одобрен - встреча назначена",
+        "rejected": "Запрос отклонен",
+        "confirmedDate": "Подтвержденная дата",
+        "confirmedTime": "Подтвержденное время",
+        "createdInfo": "Встреча создана и будет видна в разделе Встречи.",
+        "respondedOn": "Дата ответа",
+        "close": "Закрыть"
+      },
+      "respondDialog": {
+        "title": "Ответьте на запрос на встречу",
+        "statusLabel": "Статус",
+        "approve": "Одобрить",
+        "reject": "Отклонить",
+        "responseMessage": "Сообщение ответа",
+        "responsePlaceholder": "Напишите ответ пациенту",
+        "confirmedDate": "Подтвержденная дата",
+        "confirmedTime": "Подтвержденное время",
+        "cancel": "Отмена",
+        "submit": "Отправить"
+      }
+    },
+    "profileInfo": {
+      "hospitalLabel": "Больница",
+      "emailLabel": "Электронная почта",
+      "specializationLabel": "Специализация",
+      "phoneLabel": "Телефон",
+      "workPhoneLabel": "Рабочий Телефон",
+      "empty": "пусто"
+    },
+    "appointmentOptions": {
+      "smsSendingLabel": "Отправка SMS о встрече",
+      "immediateOption": "Немедленно",
+      "oneDayBeforeOption": "За день до",
+      "durationLabel": "Длительность Встречи"
+    },
+    "treatmentOptions": {
+      "treatmentFormTitle": "Форма Лечения",
+      "customServicesTitle": "Пользовательские Услуги",
+      "customDiagnosesTitle": "Пользовательские Диагнозы",
+      "medicinesTitle": "Лекарства"
+    },
+    "editProfile": {
+      "header": "Личная информация",
+      "fullNameLabel": "Полное Имя",
+      "emailLabel": "Электронная почта",
+      "phoneLabel": "Телефон",
+      "changePasswordButton": "Изменить пароль",
+      "workPhoneLabel": "Рабочий Телефон",
+      "hospitalLabel": "Больница",
+      "specializationLabel": "Специализация",
+      "uploadPhotoButton": "Загрузить Фото Профиля",
+      "saveButton": "Сохранить"
+    },
+    "changePassword": {
+      "header": "Изменить Пароль",
+      "currentPasswordLabel": "Текущий Пароль",
+      "newPasswordLabel": "Новый Пароль",
+      "newPasswordConfirmLabel": "Подтверждение Нового Пароля",
+      "saveButton": "Сохранить",
+      "successMessage": "Пароль успешно изменен!",
+      "errorMessage": {
+        "passwordMismatch": "Новый пароль и подтверждение не совпадают!",
+        "passwordLength": "Пароль должен быть не менее 6 символов!"
+      }
+    },
+    "workingHours": {
+      "title": "Управление рабочими часами",
+      "description": "Установите рабочие часы на каждый день недели. Пациенты смогут записываться только в эти часы.",
+      "appointmentDurationTitle": "Длительность приема *",
+      "appointmentDurationDesc": "Установите стандартную длительность для всех приемов. Это определяет, сколько длится каждый прием, и влияет на время следующей записи.",
+      "durationLabel": "Длительность",
+      "options": {
+        "min15": "15 минут",
+        "min30": "30 минут",
+        "min45": "45 минут",
+        "h1": "1 час",
+        "h1_5": "1.5 часа",
+        "h2": "2 часа"
+      },
+      "days": {
+        "monday": "Понедельник",
+        "tuesday": "Вторник",
+        "wednesday": "Среда",
+        "thursday": "Четверг",
+        "friday": "Пятница",
+        "saturday": "Суббота",
+        "sunday": "Воскресенье"
+      },
+      "startTime": "Время начала",
+      "endTime": "Время окончания",
+      "notWorkingOn": "Не работает в",
+      "profileNotLoaded": "Данные профиля не загружены. Пожалуйста, обновите страницу.",
+      "updatedSuccess": "Рабочие часы успешно обновлены!",
+      "save": "Сохранить рабочие часы",
+      "saving": "Сохранение..."
+    },
+    "patientDashboard": {
+      "profile": {
+        "title": "Мой Профиль",
+        "editProfile": "Редактировать Профиль",
+        "personalInformation": "Личная Информация",
+        "fullName": "Полное Имя",
+        "email": "Email",
+        "fatherName": "Отчество",
+        "phone": "Телефон",
+        "dateOfBirth": "Дата Рождения",
+        "gender": "Пол",
+        "address": "Адрес",
+        "emergencyContact": "Экстренный Контакт",
+        "bloodType": "Группа Крови",
+        "allergies": "Аллергии",
+        "medicalConditions": "Медицинские Состояния",
+        "save": "Сохранить",
+        "cancel": "Отмена",
+        "saving": "Сохранение...",
+        "patient": "Пациент"
+      },
+      "appointments": {
+        "title": "Мои Встречи",
+        "subtitle": "Управляйте подтвержденными и запрошенными встречами",
+        "myAppointments": "Мои Встречи",
+        "requestAppointment": "Запросить Встречу",
+        "noAppointments": "Нет встреч на сегодня",
+        "noAppointmentsScheduled": "На сегодня встреч не запланировано",
+        "appointmentRequest": "Запрос на Встречу",
+        "notAssigned": "Не Назначено",
+        "scheduled": "Запланировано",
+        "confirmed": "Подтверждено",
+        "cancelled": "Отменено",
+        "viewDetails": "Подробнее",
+        "loading": "Загрузка...",
+        "noTreatmentsFound": "Лечения не найдены"
+      },
+      "treatments": {
+        "title": "Мои Лечения",
+        "doctor": "Врач",
+        "diagnosis": "Диагноз",
+        "service": "Услуга",
+        "medicines": "Лекарства",
+        "date": "Дата",
+        "status": "Статус",
+        "actions": "Действия",
+        "completed": "Завершено",
+        "ongoing": "В Процессе",
+        "cancelled": "Отменено",
+        "unknown": "Неизвестно"
+      },
+      "statistics": {
+        "title": "Обзор Моего Здоровья",
+        "myAppointments": "Мои Встречи",
+        "totalTreatments": "Всего Лечений",
+        "completed": "Завершено"
+      },
+      "requestAppointment": {
+        "title": "Запросить Новую Встречу",
+        "subtitle": "Заполните форму ниже, чтобы запросить встречу с медицинским работником",
+        "specialty": "Специальность",
+        "selectSpecialty": "Выберите Специальность",
+        "doctor": "Врач",
+        "selectDoctor": "Выберите Врача",
+        "anyDoctor": "Любой доступный врач",
+        "preferredDate": "Предпочитаемая Дата",
+        "preferredTime": "Предпочитаемое Время",
+        "urgencyLevel": "Уровень Срочности",
+        "selectUrgency": "Выберите Уровень Срочности",
+        "symptoms": "Симптомы / Причина Визита",
+        "symptomsPlaceholder": "Пожалуйста, опишите ваши симптомы, беспокойства или причину встречи",
+        "symptomsHelper": "Опишите ваши симптомы, уровень боли, продолжительность и любые релевантные детали...",
+        "additionalNotes": "Дополнительные Заметки (Необязательно)",
+        "notesPlaceholder": "Любая дополнительная информация, медицинская история, лекарства или особые запросы...",
+        "resetForm": "Сбросить Форму",
+        "submitRequest": "Отправить Запрос",
+        "submitting": "Отправка...",
+        "successMessage": "Ваш запрос на встречу был успешно отправлен! Вы получите ответ в течение 24-48 часов.",
+        "urgencyLevels": {
+          "low": "Низкий - Плановый осмотр",
+          "medium": "Средний - Несрочная проблема",
+          "high": "Высокий - Срочная медицинская проблема",
+          "urgent": "Срочно - Требуется немедленное внимание"
+        },
+        "whatHappensNext": "Что происходит дальше?",
+        "reviewProcess": "• Ваш запрос на встречу будет рассмотрен медицинским персоналом",
+        "responseTime": "• Вы получите ответ в течение 24-48 часов",
+        "approvalProcess": "• Если одобрено, вы получите подтверждение с окончательными деталями встречи",
+        "trackingInfo": "• Вы можете отслеживать статус вашего запроса в разделе \"Встречи\""
+      },
+      "appointmentTabs": {
+        "confirmedAppointments": "Подтвержденные Встречи",
+        "requestedAppointments": "Запрошенные Встречи"
+      },
+      "appointmentTable": {
+        "requestDate": "Дата Запроса",
+        "specialty": "Специальность",
+        "preferredDate": "Предпочитаемая Дата",
+        "preferredTime": "Предпочитаемое Время",
+        "urgency": "Срочность",
+        "noConfirmedAppointments": "Подтвержденные встречи не найдены",
+        "noAppointmentRequests": "Запросы на встречу не найдены",
+        "viewDetails": "Подробнее",
+        "cancelRequest": "Отменить Запрос"
+      }
+    }
+  }
+}
